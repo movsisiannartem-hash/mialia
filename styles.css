@@ -374,6 +374,12 @@ button {
   }
 }
 
+@media (max-width: 42rem) {
+  .brand {
+    width: 52px;
+  }
+}
+
 @media (max-width: 42rem) and (max-height: 45rem) {
   .hero__content {
     gap: 16px;
