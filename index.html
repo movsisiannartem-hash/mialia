@@ -14,12 +14,9 @@
   <title>Миа Лиа Дом. Проектирование и строительство частных домов</title>
   <link rel="icon" href="assets/logo-white.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
-  <script>document.documentElement.classList.add('m-enter')</script>
-  <script src="menu.js" defer></script>
 </head>
 <body>
   <header class="nav masthead">
-    <a class="skip-link" href="#main">К содержанию</a>
     <div class="wrap masthead__inner">
       <img class="brand" src="assets/logo-white.png" alt="Миа Лиа Дом" width="356" height="243">
       <div class="masthead__actions">
@@ -29,7 +26,7 @@
           </svg>
           <span>Связаться</span>
         </button>
-        <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-haspopup="dialog" aria-controls="site-menu" aria-expanded="false">
+        <button class="menu-toggle" type="button" aria-label="Меню" disabled>
           <svg width="40" height="18" viewBox="0 0 40 18" fill="none" aria-hidden="true">
             <path d="M0 3h40M0 15h40" stroke="currentColor" stroke-width="2"/>
           </svg>
@@ -38,8 +35,8 @@
     </div>
   </header>
 
-  <main id="main" tabindex="-1">
-    <section class="hero" aria-labelledby="hero-title" data-enter>
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
       <picture class="hero__scene">
         <img
           src="assets/golden-hour-cabin.webp"
@@ -64,21 +61,5 @@
     </section>
   </main>
 
-  <dialog class="drawer" id="site-menu" aria-label="Меню">
-    <div class="drawer__inner">
-      <form class="drawer__dismiss" method="dialog">
-        <button class="menu-toggle drawer__close" type="submit" aria-label="Закрыть меню" autofocus>
-          <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
-            <path d="m4 4 18 18M22 4 4 22" stroke="currentColor" stroke-width="1.75"/>
-          </svg>
-        </button>
-      </form>
-      <nav class="drawer__nav" aria-label="Основная навигация">
-        <button type="button" aria-current="page" data-menu-home>Главная</button>
-        <button type="button" disabled>Проекты</button>
-        <button type="button" disabled>Контакты</button>
-      </nav>
-    </div>
-  </dialog>
 </body>
 </html>
